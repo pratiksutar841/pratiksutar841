@@ -1,21 +1,96 @@
- Hi 👋, I'm Pratik Sutar
- 
- A passionate Python Developer and designer from India
- 
- 
-   👀 I’m interested in Python development and designing.
-   🌱 I’m currently learning Data Science 
-   💞️ I love coding + learning + repeating ✨
-   👉🏻 How to reach me pratiksutar841.com
-   📫 Connect with me linkedin.com/in/pratik-sutar-
 <h1 align="center">Hi 👋, I'm Pratik Sutar</h1>
-<h3 align="center">A passionate Python developer from India</h3>
+<h3 align="center">Backend Developer | Data Analyst | Machine Learning Enthusiast</h3>
 
-- 📫 How to reach me **pratiksutar841@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+Computer Science Graduate (2025) with strong fundamentals in software development, data analytics, and applied machine learning.
+I build end-to-end systems — from backend APIs and databases to ML models and dashboards.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
+
+### 👨‍💻 About Me
+
+- 🔭 Currently working as **Backend Developer Intern @ Markytics.AI**
+- 📊 Former **Data Analyst Intern @ CodePlaced**
+- 🌱 Learning & building in **Data Science, Machine Learning & Backend Systems**
+- 💡 Interested in scalable backend architectures, analytics engineering & ML deployment
+- 📈 Passionate about solving real-world problems using data-driven solutions
+- 📫 Reach me at: **pratiksutar841@gmail.com**
+- 🔗 LinkedIn: **linkedin.com/in/pratik-sutar-**
+
+---
+
+### 🚀 Professional Experience
+
+#### 🏢 Backend Developer Intern – Markytics.AI (Jan 2026 – Present)
+- Working on backend architecture and scalable data workflows
+- Designing APIs and optimizing database performance
+
+#### 📊 Data Analyst Intern – CodePlaced (Oct 2025 – Jan 2026)
+- Automated accounting & HR analytics using Excel + VBA
+- Built KPI dashboards using SQL (MySQL / BigQuery)
+- Migrated 100+ queries from PostgreSQL to MySQL for performance optimization
+
+#### 💻 Python Full Stack Developer Intern – QSpiders (Feb 2025 – Sep 2025)
+- Developed a full-stack real estate web application using Django
+- Designed REST APIs for authentication and dynamic filtering
+- Automated backend workflows to reduce manual processing
+
+---
+
+### 🧠 Featured Projects
+
+#### 📌 Sensor Fault Detection System
+- Built end-to-end anomaly detection ML model
+- Processed 500,000+ sensor data points
+- Achieved ~90% detection accuracy
+
+#### 📌 Myntra Review Scraper & Analytics
+- Scraped and processed 100,000+ product records
+- Built Power BI dashboards for sentiment and pricing analysis
+- Optimized scalable data collection pipeline
+
+---
+
+### 🛠️ Technical Skills
+
+#### 💻 Programming
+Python | SQL | Java | C
+
+#### 📊 Data & ML
+Pandas | NumPy | Scikit-learn  
+Classification | Regression | Clustering  
+Feature Engineering | Model Evaluation  
+
+#### 📈 Visualization & BI
+Power BI | Tableau | Matplotlib | Seaborn
+
+#### 🗄️ Backend & Databases
+Django | FastAPI | REST APIs  
+MySQL | MongoDB | BigQuery
+
+#### ⚙️ Tools & Platforms
+Git | GitHub | Docker | AWS EC2  
+Jupyter Notebook | Google Colab  
+
+---
+
+### 🏆 Certifications
+
+- Oracle Certified Foundations Associate – Database (SQL)
+- Google Analytics Certification (GA4)
+- AI/ML for Geodata Analysis – ISRO
+- Deloitte Data Analytics Simulation – Forage
+- Career Essentials in Data Analysis – Microsoft & LinkedIn
+
+---
+
+### 🎯 Career Objective
+
+Seeking an entry-level Backend / Data / ML role where strong engineering fundamentals and analytical thinking can create measurable business impact.
+
+---
+
+<p align="center">
+💞️ I love coding + learning + building + repeating ✨
+</p>
