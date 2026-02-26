@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pratik Sutar</h1>
-<h3 align="center">Backend Developer | Data Analyst | Machine Learning Enthusiast</h3>
+<h3 align="center">Backend Developer | Data Analyst </h3>
 
 <p align="center">
 Computer Science Graduate (2025) with strong fundamentals in software development, data analytics, and applied machine learning.
