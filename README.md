@@ -193,17 +193,15 @@ Graduation: 2025 | Aggregate: 86%
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pratiksutar841&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiksutar841&layout=compact&theme=tokyonight" alt="Top Languages"/>
+  <img src="https://streak-stats.demolab.com?user=pratiksutar841&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
+
 
 ## 🎯 Career Objective
 
